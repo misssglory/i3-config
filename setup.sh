@@ -1,3 +1,8 @@
+set -x
+sudo apt install i3 i3status i3lock dunst rofi
 mkdir -p ~/.config/i3
 cp config ~/.config/i3/
+cp volume.sh ~/.config/i3/
+chmod +x ~/.config/i3/volume.sh
+sudo cp dunstrc /etc/xdg/dunst/dunstrc
 
